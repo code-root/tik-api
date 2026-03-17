@@ -1,0 +1,26 @@
+# APK files
+*.apk
+*.xapk
+
+# Decompiled output
+tools/apk/decompiled/
+
+# Traffic captures
+tools/traffic/*.flow
+tools/traffic/*.jsonl
+
+# Signature output
+*.signature.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# mitmproxy
+~/.mitmproxy/

@@ -1,0 +1,3 @@
+mitmproxy>=12.0.0
+frida-tools>=14.0.0
+requests>=2.31.0
